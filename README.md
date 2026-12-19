@@ -1,5 +1,7 @@
 # Hi, I'm Chandru B 👋
 
+**Portfolio:** [Explore my live portfolio](https://chandru-ai-portfolio-zl7z.vercel.app/)
+
 **AI & ML | Software Development | Data Analytics | Applied Cybersecurity**
 
 I'm an M.Sc. Artificial Intelligence student at Bharathiar University, Coimbatore, with a B.Sc. in AI & ML. I enjoy building practical, data-driven software — from machine learning models and analytical dashboards to Android applications and backend APIs.
